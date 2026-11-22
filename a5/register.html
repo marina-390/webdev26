@@ -1,0 +1,91 @@
+<!--
+  Centria Edu - Basics of Web Development
+
+  Original author: Ville Heikkiniemi
+  Modified by: Maryna Yehereva
+  Last modified: 22.11.2026
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - Damon Turns 11</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <img class="portrait" src="images/damon-portrait.jpg" alt="Close-up of Damon's face with bright blue eyes and black and white fur">
+    <h1>Join Damon's pack</h1>
+    <p class="tagline">Hikes, photos and husky news</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="register.html" class="active">Register</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>Registration</h2>
+      <p>Register to join Damon's pack. Members get news about new gallery photos and invitations to our group hikes in Finland and the north. Fill in all fields below. Fields marked with * are required.</p>
+
+      <form class="register-form" action="https://httpbin.org/post" method="post">
+
+        <div class="field">
+          <label for="name">Name *</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+        </div>
+
+        <div class="field">
+          <label for="email">Email address *</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+
+        <div class="field">
+          <label for="username">Username * <span class="hint">(at least 3 characters)</span></label>
+          <input type="text" id="username" name="username" minlength="3" autocomplete="username" required>
+        </div>
+
+        <div class="field">
+          <label for="password">Password * <span class="hint">(at least 8 characters)</span></label>
+          <input type="password" id="password" name="password" minlength="8" autocomplete="new-password" required>
+        </div>
+
+        <div class="field">
+          <label for="usertype">I am a *</label>
+          <select id="usertype" name="usertype" required>
+            <option value="">-- Choose one --</option>
+            <option value="family">Family member</option>
+            <option value="friend">Friend</option>
+            <option value="husky-owner">Fellow husky owner</option>
+            <option value="dog-lover">Dog lover</option>
+          </select>
+        </div>
+
+        <div class="terms">
+          <h3>Terms of Use</h3>
+          <p>Photos on this website are for personal viewing only and may not be copied or shared without permission. Your details are used only to send pack news and hike invitations, and you can ask to be removed at any time. Dogs joining our hikes must be on a leash and vaccinated.</p>
+        </div>
+
+        <div class="field checkbox">
+          <input type="checkbox" id="terms" name="terms" value="accepted" required>
+          <label for="terms">I accept the Terms of Use *</label>
+        </div>
+
+        <button type="submit">Register</button>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Maryna Yehereva</p>
+  </footer>
+
+</body>
+</html>
