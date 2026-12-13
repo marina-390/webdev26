@@ -1,0 +1,68 @@
+<!--
+  Centria Edu - Basics of Web Development
+
+  Original author: Ville Heikkiniemi
+  Modified by: Maryna Yehereva
+  Last modified: 13.12.2026
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Members - Damon Turns 11</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <img class="portrait" src="images/damon-portrait.jpg" alt="Close-up of Damon's face with bright blue eyes and black and white fur">
+    <h1>Damon's pack</h1>
+    <p class="tagline">Everyone who has joined so far</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="register.html">Register</a>
+      <a href="registered.html" class="active">Members</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>Registered members</h2>
+      <p>Registrations saved in this browser are listed below. Times are shown in UTC.</p>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col" data-field="name">Name</th>
+              <th scope="col" data-field="email">Email address</th>
+              <th scope="col" data-field="username">Username</th>
+              <th scope="col" data-field="password">Password (not saved)</th>
+              <th scope="col" data-field="usertype">User type</th>
+              <th scope="col" data-field="terms">Terms accepted</th>
+              <th scope="col" data-field="source">Source</th>
+              <th scope="col" data-field="submittedAt">Registered at (UTC)</th>
+            </tr>
+          </thead>
+          <tbody id="table-rows"></tbody>
+        </table>
+      </div>
+
+      <p id="table-status" role="status"></p>
+      <button type="button" id="clear-table">Clear saved data</button>
+      <p><a href="register.html">&larr; Back to the registration form</a></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Maryna Yehereva</p>
+  </footer>
+
+</body>
+</html>
