@@ -266,17 +266,29 @@ table {
   width: 100%;
   border-collapse: collapse;
   margin-top: 20px;
-  font-size: 0.95em;
+  font-size: 0.85em;
 }
 
 th,
 td {
-  padding: 10px 12px;
+  padding: 8px;
   text-align: left;
-  border-bottom: 1px solid #a9c6de;
+  border: 1px solid #a9c6de;
 }
 
 td {
+  overflow-wrap: break-word;
+}
+
+/* Keep user type, source and timestamp on one line */
+td:nth-child(5),
+td:nth-child(7),
+td:nth-child(8) {
+  white-space: nowrap;
+}
+
+/* Long email addresses may wrap so the table fits the page */
+td:nth-child(2) {
   overflow-wrap: anywhere;
 }
 
