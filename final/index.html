@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<!--
+  Centria Edu - Basics of Web Development
+  Final assignment: boat dealer website
+
+  Author: Maryna Yehereva
+  Last modified: 16.12.2026
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blue Lake Boats – Boats for Sale</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Blue Lake Boats</a>
+    <nav>
+      <a href="boat1.html">Terhi 475 Twin C</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <p class="hero-label">Used boats · Kokkola</p>
+      <h1>Welcome to Blue Lake Boats</h1>
+      <p class="hero-text">We sell carefully inspected used boats for fishing, day trips and relaxed summer days on the lake.</p>
+      <p class="hero-buttons">
+        <a href="#boats" class="button">Browse boats</a>
+        <a href="contact.html" class="button button-light">Contact us</a>
+      </p>
+      <ul class="hero-features">
+        <li>Inspected boats</li>
+        <li>Honest prices</li>
+        <li>Viewings by appointment</li>
+      </ul>
+    </section>
+
+    <section class="boats" id="boats">
+      <h2>Boats for sale</h2>
+
+      <div class="cards">
+
+        <article class="card">
+          <img src="images/terhi-1.jpg" alt="White Terhi 475 Twin C motorboat on a trailer in a driveway">
+          <h3>Terhi 475 Twin C</h3>
+          <p class="price">9 900 €</p>
+          <a href="boat1.html">View details of Terhi 475 Twin C &rarr;</a>
+        </article>
+
+        <article class="card">
+          <img src="images/boat2.jpg" alt="Aluminium Nordic Fisher 510 open boat with an outboard motor on a trailer in an autumn yard">
+          <h3>Nordic Fisher 510</h3>
+          <p class="price">14 500 €</p>
+          <a href="contact.html?boat=nordic-fisher-510">Ask about Nordic Fisher 510 &rarr;</a>
+        </article>
+
+        <article class="card">
+          <img src="images/boat3.jpg" alt="White Lake Cruiser 600 Cabin motorboat moored at a wooden pier on a calm lake">
+          <h3>Lake Cruiser 600 Cabin</h3>
+          <p class="price">32 000 €</p>
+          <a href="contact.html?boat=lake-cruiser-600">Ask about Lake Cruiser 600 Cabin &rarr;</a>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Interested?</h2>
+      <p>Ask us more about the boats or book a viewing.</p>
+      <p><a href="contact.html" class="button">Contact us</a></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>
+      Phone: <a href="tel:+358401234567">+358 40 123 4567</a> &middot;
+      Email: <a href="mailto:info@bluelakeboats.fi">info@bluelakeboats.fi</a>
+    </p>
+    <p class="footer-note">Photos of Nordic Fisher 510 and Lake Cruiser 600 Cabin are AI-generated.</p>
+    <p>&copy; 2026 Blue Lake Boats</p>
+  </footer>
+
+</body>
+</html>

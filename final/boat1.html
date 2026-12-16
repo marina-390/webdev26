@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<!--
+  Centria Edu - Basics of Web Development
+  Final assignment: boat dealer website
+
+  Author: Maryna Yehereva
+  Last modified: 16.12.2026
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terhi 475 Twin C – Blue Lake Boats</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Blue Lake Boats</a>
+    <nav>
+      <a href="boat1.html" aria-current="page">Terhi 475 Twin C</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <p><a href="index.html" class="back-link">&larr; Back to all boats</a></p>
+
+    <div class="boat-detail">
+
+      <!-- Photo gallery: click a photo to open it large, click × to close -->
+      <section class="gallery" id="gallery" aria-labelledby="gallery-heading">
+        <h2 id="gallery-heading" class="visually-hidden">Photos</h2>
+        <a href="#photo-1">
+          <img class="gallery-main" src="images/terhi-1.jpg" alt="Open large photo: white Terhi 475 Twin C motorboat on a trailer, seen from the side">
+        </a>
+        <p class="gallery-hint">Click a photo to open it in full size.</p>
+        <ul class="thumbnails">
+          <li>
+            <a href="#photo-1">
+              <img src="images/terhi-1-thumb.jpg" alt="Open large photo: side view of the boat on a trailer">
+            </a>
+          </li>
+          <li>
+            <a href="#photo-2">
+              <img src="images/terhi-2-thumb.jpg" alt="Open large photo: rear view with the Honda 50 outboard motor">
+            </a>
+          </li>
+          <li>
+            <a href="#photo-3">
+              <img src="images/terhi-3-thumb.jpg" alt="Open large photo: the boat moored at a pier on a lake">
+            </a>
+          </li>
+        </ul>
+
+        <!-- Large photos. Hidden until a link to #photo-1, #photo-2 or #photo-3 is clicked -->
+        <div class="lightbox" id="photo-1">
+          <a href="#gallery" class="lightbox-close" aria-label="Close photo">&times;</a>
+          <img src="images/terhi-1.jpg" alt="White Terhi 475 Twin C motorboat on a trailer, seen from the side">
+        </div>
+        <div class="lightbox" id="photo-2">
+          <a href="#gallery" class="lightbox-close" aria-label="Close photo">&times;</a>
+          <img src="images/terhi-2.jpg" alt="Rear view of the Terhi 475 Twin C with the Honda 50 outboard motor and swim ladder">
+        </div>
+        <div class="lightbox" id="photo-3">
+          <a href="#gallery" class="lightbox-close" aria-label="Close photo">&times;</a>
+          <img src="images/terhi-3.jpg" alt="Terhi 475 Twin C moored at a wooden pier on a calm lake">
+        </div>
+      </section>
+
+      <!-- Name, price and the inquiry button -->
+      <section class="boat-info">
+        <h1>Terhi 475 Twin C</h1>
+        <p class="boat-subtitle">Make: Terhi &middot; Model: 475 Twin C &middot; Motorboat</p>
+        <p class="price">9 900 €</p>
+        <p>A reliable and easy-to-handle Finnish twin-console motorboat for fishing, day trips and summer days at the cottage. The boat is in good condition and comes with a Honda 50 hp four-stroke outboard motor.</p>
+        <p>The open deck has room for five people, and the two consoles with windshields give shelter while driving. Stainless steel railings, a bow rail and a swim ladder at the stern make it safe and easy to get on and off the boat.</p>
+        <p><a href="contact.html?boat=terhi-475" class="button">Ask about this boat</a></p>
+      </section>
+
+    </div>
+
+    <section class="specs">
+      <h2>Technical specifications</h2>
+
+      <div class="spec-tables">
+
+        <table>
+          <caption>Boat</caption>
+          <tr><th scope="row">Registration number</th><td>P75921</td></tr>
+          <tr><th scope="row">Make</th><td>Terhi</td></tr>
+          <tr><th scope="row">Model</th><td>475 Twin C</td></tr>
+          <tr><th scope="row">Boat type</th><td>Motorboat</td></tr>
+          <tr><th scope="row">Year of manufacture</th><td>2017</td></tr>
+          <tr><th scope="row">Model year</th><td>2018</td></tr>
+          <tr><th scope="row">First put into service</th><td>14 April 2020</td></tr>
+          <tr><th scope="row">Deck configuration</th><td>Open</td></tr>
+          <tr><th scope="row">Hull material</th><td>Reinforced plastic</td></tr>
+          <tr><th scope="row">Hull type</th><td>Monohull</td></tr>
+          <tr><th scope="row">Main colour</th><td>White</td></tr>
+          <tr><th scope="row">Hull length</th><td>4.75 m</td></tr>
+          <tr><th scope="row">Maximum beam</th><td>1.85 m</td></tr>
+          <tr><th scope="row">Draught</th><td>0.28 m</td></tr>
+          <tr><th scope="row">Weight</th><td>370 kg</td></tr>
+          <tr><th scope="row">Maximum engine power</th><td>45.00 kW (61.18 hp)</td></tr>
+          <tr><th scope="row">Design category</th><td>C</td></tr>
+          <tr><th scope="row">Maximum capacity</th><td>5 people</td></tr>
+        </table>
+
+        <table>
+          <caption>Engine</caption>
+          <tr><th scope="row">Make</th><td>Honda</td></tr>
+          <tr><th scope="row">Model</th><td>50</td></tr>
+          <tr><th scope="row">Engine type</th><td>Outboard</td></tr>
+          <tr><th scope="row">Power</th><td>36.78 kW (50.00 hp)</td></tr>
+          <tr><th scope="row">Fuel type</th><td>Petrol</td></tr>
+          <tr><th scope="row">First put into service</th><td>14 April 2020</td></tr>
+        </table>
+
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Interested in this boat?</h2>
+      <p>Send us a question or book a viewing.</p>
+      <p><a href="contact.html?boat=terhi-475" class="button">Ask about this boat</a></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>
+      Phone: <a href="tel:+358401234567">+358 40 123 4567</a> &middot;
+      Email: <a href="mailto:info@bluelakeboats.fi">info@bluelakeboats.fi</a>
+    </p>
+    <p class="footer-note">Photos of Nordic Fisher 510 and Lake Cruiser 600 Cabin are AI-generated.</p>
+    <p>&copy; 2026 Blue Lake Boats</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<!--
+  Centria Edu - Basics of Web Development
+  Final assignment: boat dealer website
+
+  Author: Maryna Yehereva
+  Last modified: 16.12.2026
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact – Blue Lake Boats</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Blue Lake Boats</a>
+    <nav>
+      <a href="boat1.html">Terhi 475 Twin C</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="intro">
+      <h1>Contact us</h1>
+      <p>Do you have a question about a boat or would you like to book a viewing? Fill in the form below and we will reply within two working days.</p>
+    </section>
+
+    <div class="contact-layout">
+
+      <!-- Inquiry form -->
+      <section class="contact-form" aria-labelledby="form-heading">
+        <h2 id="form-heading">Send an inquiry</h2>
+        <p class="form-note">Fields marked with * are required.</p>
+
+        <form method="get">
+
+          <p>
+            <label for="name">Name *</label>
+            <input type="text" id="name" name="name" autocomplete="name" minlength="2" required>
+          </p>
+
+          <p>
+            <label for="email">Email address *</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </p>
+
+          <p>
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel">
+          </p>
+
+          <p>
+            <label for="boat">Boat of interest</label>
+            <select id="boat" name="boat">
+              <option value="">Choose a boat</option>
+              <option value="terhi-475">Terhi 475 Twin C – 9 900 €</option>
+              <option value="nordic-fisher-510">Nordic Fisher 510 – 14 500 €</option>
+              <option value="lake-cruiser-600">Lake Cruiser 600 Cabin – 32 000 €</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="6" minlength="10" required></textarea>
+          </p>
+
+          <p>
+            <button type="submit" class="button">Send inquiry</button>
+          </p>
+
+        </form>
+      </section>
+
+      <!-- Company contact information -->
+      <section class="contact-info" aria-labelledby="info-heading">
+        <h2 id="info-heading">Contact information</h2>
+        <address>
+          <strong>Blue Lake Boats</strong><br>
+          Rantatie 12<br>
+          67100 Kokkola, Finland<br><br>
+          Phone: <a href="tel:+358401234567">+358 40 123 4567</a><br>
+          Email: <a href="mailto:info@bluelakeboats.fi">info@bluelakeboats.fi</a>
+        </address>
+
+        <h3>Opening hours</h3>
+        <p>
+          Mon–Fri 10:00–17:00<br>
+          Sat 10:00–14:00<br>
+          Sun closed
+        </p>
+      </section>
+
+    </div>
+
+  </main>
+
+  <footer>
+    <p>
+      Phone: <a href="tel:+358401234567">+358 40 123 4567</a> &middot;
+      Email: <a href="mailto:info@bluelakeboats.fi">info@bluelakeboats.fi</a>
+    </p>
+    <p class="footer-note">Photos of Nordic Fisher 510 and Lake Cruiser 600 Cabin are AI-generated.</p>
+    <p>&copy; 2026 Blue Lake Boats</p>
+  </footer>
+
+</body>
+</html>
