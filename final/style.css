@@ -19,6 +19,10 @@ body {
   line-height: 1.6;
   color: #1b2a3a;
   background-color: #eef3f7;
+  /* Keeps the footer at the bottom of the window on short pages */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 img {
@@ -51,7 +55,7 @@ a {
 
 header {
   background-color: #1b2a3a;
-  padding: 15px 20px;
+  padding: 14px 20px;
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -63,8 +67,8 @@ header {
 .logo {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  padding: 6px 16px 6px 6px;
+  gap: 8px;
+  padding: 3px 14px 3px 3px;
   color: #ffffff;
   font-size: 1.25em;
   font-weight: bold;
@@ -77,8 +81,8 @@ header {
 /* Boat icon in a circle before the name */
 .logo::before {
   content: "";
-  width: 40px;
-  height: 40px;
+  width: 32px;
+  height: 32px;
   background-image: url("images/logo-icon.svg");
   background-size: cover;
   flex-shrink: 0;
@@ -108,8 +112,8 @@ nav a:focus {
   background-color: #2f6690;
 }
 
-/* The page the user is on right now */
-nav a[aria-current="page"] {
+/* The page (or section) the user is in right now */
+nav a[aria-current] {
   background-color: #ffffff;
   color: #1b2a3a;
 }
@@ -117,6 +121,7 @@ nav a[aria-current="page"] {
 /* ---------- Main content box ---------- */
 
 main {
+  width: 100%;
   max-width: 1100px;
   margin: 30px auto;
   padding: 40px;
@@ -331,16 +336,6 @@ section:last-child {
   margin-top: -10px;
 }
 
-/* Hidden on screen but read by screen readers */
-.visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
-  white-space: nowrap;
-}
-
 .gallery > a {
   display: block;
 }
@@ -537,30 +532,28 @@ address {
   font-style: normal;
 }
 
+/* Thank you message under the form (empty until the form is sent) */
+#form-status:not(:empty) {
+  padding: 12px 15px;
+  border-left: 5px solid #2e7d4f;
+  border-radius: 6px;
+  background-color: #e6f4ea;
+  color: #1d5634;
+}
+
 /* ---------- Footer ---------- */
 
 footer {
+  margin-top: auto;
   background-color: #1b2a3a;
   color: #ffffff;
   text-align: center;
-  padding: 25px 20px;
+  padding: 30px 20px;
+  line-height: 1.4;
 }
 
 footer p {
-  margin: 0 0 8px;
-}
-
-footer p:last-child {
-  margin-bottom: 0;
-}
-
-footer a {
-  color: #ffffff;
-}
-
-.footer-note {
-  font-size: 0.85em;
-  color: #c9d6e2;
+  margin: 0;
 }
 
 /* ---------- Tablets ---------- */
@@ -575,16 +568,35 @@ footer a {
 /* ---------- Small screens ---------- */
 
 @media (max-width: 600px) {
+  /* Thinner header: logo stays on the left, menu next to it */
   header {
-    flex-direction: column;
-    text-align: center;
+    padding: 14px 12px;
+    gap: 10px 6px;
+  }
+
+  .logo {
+    font-size: 0.95em;
+    gap: 6px;
+    padding: 3px 10px 3px 3px;
+  }
+
+  .logo::before {
+    width: 28px;
+    height: 28px;
   }
 
   nav {
-    justify-content: center;
+    gap: 2px;
   }
 
+  nav a {
+    font-size: 0.85em;
+    padding: 4px 8px;
+  }
+
+  /* On phones the white box fills the space down to the footer */
   main {
+    flex: 1;
     margin: 0;
     padding: 25px 15px;
     border-radius: 0;
